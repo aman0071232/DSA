@@ -1,23 +1,27 @@
 class Solution {
 public:
+    int t[101];
+
+    int solve(int i, string& s, int& n) {
+        if (t[i] != -1) {
+            return t[i];
+        }
+        if (i == n) {
+            return t[i] = 1;
+        }
+        if (s[i] == '0') {
+            return t[i] = 0;
+        }
+        int result = solve(i + 1, s, n);
+        if (i + 1 < n) {
+            if (s[i] == '1' || (s[i] == '2' && s[i + 1] <= '6'))
+                result += solve(i + 2, s, n);
+        }
+        return t[i] = result;
+    }
     int numDecodings(string s) {
         int n = s.size();
-
-        if (s[0] == '0')
-            return 0;
-        vector<int> dp(n + 1, 0);
-        dp[0] = 1;
-        dp[1] = 1;
-
-        for (int i = 2; i <= n; i++) {
-            if (s[i - 1] != '0') {
-                dp[i] += dp[i - 1];
-            }
-            int num = (s[i - 2] - '0') * 10 + (s[i - 1] - '0');
-            if (num >= 10 && num <= 26) {
-                dp[i] += dp[i - 2];
-            }
-        }
-        return dp[n];
+        memset(t, -1, sizeof(t));
+        return solve(0, s, n);
     }
 };
