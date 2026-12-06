@@ -1,26 +1,26 @@
 class Solution {
 public:
-    int m;
-    int n;
+    int m, n;
     int t[501][501];
-    int solve(int i, int j, vector<int>& nums1, vector<int>& nums2) {
-        if (i >= m || j >= n)
+    int solve(vector<int>& nums1, vector<int>& nums2, int i, int j) {
+        if (i >= m || j >= n) {
             return 0;
-        if (t[i][j] != -1)
-            return t[i][j];
-        if (nums1[i] == nums2[j]) {
-            return t[i][j] = 1 + solve(i + 1, j + 1, nums1, nums2);
-
-        } else {
-            int fix_i = solve(i, j + 1, nums1, nums2);
-            int fix_j = solve(i + 1, j, nums1, nums2);
-            return t[i][j] = max(fix_i, fix_j);
         }
+        if (t[i][j] != -1) {
+            return t[i][j];
+        }
+        int include = 0;
+        if (nums1[i] == nums2[j]) {
+            include = 1 + solve(nums1, nums2, i + 1, j + 1);
+        }
+        int include_i = solve(nums1, nums2, i + 1, j);
+        int include_j = solve(nums1, nums2, i, j + 1);
+        return t[i][j] = max({include, include_i, include_j});
     }
     int maxUncrossedLines(vector<int>& nums1, vector<int>& nums2) {
-         m = nums1.size();
-         n = nums2.size();
+        m = nums1.size();
+        n = nums2.size();
         memset(t, -1, sizeof(t));
-        return solve(0, 0, nums1, nums2);
+        return solve(nums1, nums2, 0, 0);
     }
 };
