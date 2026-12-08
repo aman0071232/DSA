@@ -14,4 +14,3 @@ int reverse(int n){
     return revNum;
 }
 };
-
