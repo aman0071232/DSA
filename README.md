@@ -85,6 +85,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/aman0071232/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [0983-minimum-cost-for-tickets](https://github.com/aman0071232/DSA/tree/master/0983-minimum-cost-for-tickets) |
 | [1004-max-consecutive-ones-iii](https://github.com/aman0071232/DSA/tree/master/1004-max-consecutive-ones-iii) |
+| [1023-camelcase-matching](https://github.com/aman0071232/DSA/tree/master/1023-camelcase-matching) |
 | [1031-maximum-sum-of-two-non-overlapping-subarrays](https://github.com/aman0071232/DSA/tree/master/1031-maximum-sum-of-two-non-overlapping-subarrays) |
 | [1035-uncrossed-lines](https://github.com/aman0071232/DSA/tree/master/1035-uncrossed-lines) |
 | [1043-partition-array-for-maximum-sum](https://github.com/aman0071232/DSA/tree/master/1043-partition-array-for-maximum-sum) |
@@ -239,6 +240,7 @@
 | [0926-flip-string-to-monotone-increasing](https://github.com/aman0071232/DSA/tree/master/0926-flip-string-to-monotone-increasing) |
 | [0936-stamping-the-sequence](https://github.com/aman0071232/DSA/tree/master/0936-stamping-the-sequence) |
 | [0981-time-based-key-value-store](https://github.com/aman0071232/DSA/tree/master/0981-time-based-key-value-store) |
+| [1023-camelcase-matching](https://github.com/aman0071232/DSA/tree/master/1023-camelcase-matching) |
 | [1048-longest-string-chain](https://github.com/aman0071232/DSA/tree/master/1048-longest-string-chain) |
 | [1189-maximum-number-of-balloons](https://github.com/aman0071232/DSA/tree/master/1189-maximum-number-of-balloons) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/aman0071232/DSA/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
@@ -527,6 +529,7 @@
 | [0844-backspace-string-compare](https://github.com/aman0071232/DSA/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/aman0071232/DSA/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/aman0071232/DSA/tree/master/0977-squares-of-a-sorted-array) |
+| [1023-camelcase-matching](https://github.com/aman0071232/DSA/tree/master/1023-camelcase-matching) |
 | [1048-longest-string-chain](https://github.com/aman0071232/DSA/tree/master/1048-longest-string-chain) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aman0071232/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/aman0071232/DSA/tree/master/1679-max-number-of-k-sum-pairs) |
@@ -1282,6 +1285,7 @@
 | ------- |
 | [0139-word-break](https://github.com/aman0071232/DSA/tree/master/0139-word-break) |
 | [0386-lexicographical-numbers](https://github.com/aman0071232/DSA/tree/master/0386-lexicographical-numbers) |
+| [1023-camelcase-matching](https://github.com/aman0071232/DSA/tree/master/1023-camelcase-matching) |
 | [2707-extra-characters-in-a-string](https://github.com/aman0071232/DSA/tree/master/2707-extra-characters-in-a-string) |
 ## Brute-Force Search
 |  |
@@ -1407,4 +1411,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/aman0071232/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## String Matching
+|  |
+| ------- |
+| [1023-camelcase-matching](https://github.com/aman0071232/DSA/tree/master/1023-camelcase-matching) |
 <!---LeetCode Topics End-->
