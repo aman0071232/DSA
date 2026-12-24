@@ -378,6 +378,7 @@
 | [0189-rotate-array](https://github.com/aman0071232/DSA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/aman0071232/DSA/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/aman0071232/DSA/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/aman0071232/DSA/tree/master/0319-bulb-switcher) |
 | [0343-integer-break](https://github.com/aman0071232/DSA/tree/master/0343-integer-break) |
 | [0365-water-and-jug-problem](https://github.com/aman0071232/DSA/tree/master/0365-water-and-jug-problem) |
 | [0371-sum-of-two-integers](https://github.com/aman0071232/DSA/tree/master/0371-sum-of-two-integers) |
@@ -839,6 +840,7 @@
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/aman0071232/DSA/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/aman0071232/DSA/tree/master/1025-divisor-game) |
 | [1227-airplane-seat-assignment-probability](https://github.com/aman0071232/DSA/tree/master/1227-airplane-seat-assignment-probability) |
 | [2749-minimum-operations-to-make-the-integer-zero](https://github.com/aman0071232/DSA/tree/master/2749-minimum-operations-to-make-the-integer-zero) |
